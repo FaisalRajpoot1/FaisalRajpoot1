@@ -51,7 +51,7 @@ Proposal submitted to the IEEE IES Generative AI Challenge 2027.
 - **1st place**, Custom GPTs 48-hour hackathon (134 teams, 2024)
 - **1st place**, Phi-2 Technology 24-hour challenge (71 teams, 2024)
 - **Harvard CS50 Puzzle Day**: 9 of 9 puzzles with a team, three years in a row (2024, 2025, 2026)
-- **Advent of Code 2023**: 29th-highest in Pakistan, all 25 days. [Code](https://github.com/FaisalRajpoot1/Advent-of-Code)
+- **Advent of Code 2023**: 29th-highest in Pakistan, all 25 days
 - **Meta Hacker Cup 2024**: Round 1, rank 6,913 of 22,000
 - **Prime Minister's Laptop Scheme** (2022), for academic merit
 
@@ -76,7 +76,7 @@ Proposal submitted to the IEEE IES Generative AI Challenge 2027.
 <details>
 <summary><b>More: education and other work</b></summary>
 
-- **BS Software Engineering**, University of Sargodha (2020–2024). CGPA 3.12/4.00. Final-year project: [Shopyfier](https://github.com/FaisalRajpoot1/Shopyfier), a full-stack e-commerce platform
+- **BS Software Engineering**, University of Sargodha (2020–2024). CGPA 3.12/4.00. Final-year project: Shopyfier, a full-stack e-commerce platform
 - **MentalDisOnt** (2023): an OWL ontology of DSM-5 diagnostic criteria, supervised by the Head of Department. [Code](https://github.com/FaisalRajpoot1/Mental-Disorder-Ontology)
 - **MERN Stack Developer Intern**, Rolustech (2024)
 
